@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-soft: "Inter", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #F7F3ED;
+  color: #7C6F64;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.paper-texture {
+  background-image:
+    linear-gradient(rgba(124, 111, 100, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124, 111, 100, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.soft-field {
+  @apply w-full rounded-lg border border-[#D9C7A3] bg-[#FFFCF7] px-3 py-2 text-sm text-[#7C6F64] outline-none transition focus:border-[#9B886E] focus:ring-2 focus:ring-[#D9C7A3]/40;
+}
+
+.soft-label {
+  @apply text-xs font-medium text-[#7C6F64]/70;
+}
+
+.soft-button {
+  @apply inline-flex items-center justify-center rounded-lg bg-[#D9C7A3] px-4 py-2 text-sm font-medium text-[#7C6F64] shadow-sm transition hover:bg-[#CDB891] focus:outline-none focus:ring-2 focus:ring-[#D9C7A3]/50;
+}
+
+.quiet-button {
+  @apply inline-flex items-center justify-center rounded-lg border border-[#D9C7A3] bg-[#FFFCF7] px-3 py-2 text-sm font-medium text-[#7C6F64] transition hover:bg-[#F2E8D8];
+}
+
+.morandi-primary {
+  @apply bg-[#C98F6B] text-white shadow-[0_12px_26px_rgba(151,105,79,0.22)] transition hover:bg-[#B98160];
+}
+
+.morandi-sage {
+  @apply bg-[#A6AE92] text-white shadow-[0_10px_22px_rgba(118,128,99,0.18)] transition hover:bg-[#929C80];
+}
+
+.morandi-blue {
+  @apply bg-[#AAB7BF] text-white shadow-[0_10px_22px_rgba(104,119,130,0.16)] transition hover:bg-[#97A7B1];
+}
+
+.morandi-rose {
+  @apply bg-[#C7A29A] text-white shadow-[0_10px_22px_rgba(143,105,99,0.16)] transition hover:bg-[#B58F87];
+}
+
+.morandi-muted {
+  @apply bg-[#E8DCCF] text-[#7C6F64] transition hover:bg-[#DDD0C1];
+}
+
+.morandi-chip {
+  @apply bg-[#E7DED2] text-[#7C6F64];
+}
+
+.morandi-panel {
+  @apply bg-[#F3EAE0];
+}
